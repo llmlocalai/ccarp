@@ -39,6 +39,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <span className="whitespace-nowrap">Passed CCAR-P: Nov 2026</span>
           </div>
         </footer>
+        {/* Vercel Web Analytics: page views only, served from this site's own /_vercel path. */}
+        <script defer src="/_vercel/insights/script.js" />
       </body>
     </html>
   );
